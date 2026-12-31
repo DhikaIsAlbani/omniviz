@@ -1,8 +1,8 @@
 {
   "id": ".",
-  "name": "God's Eye View",
-  "short_name": "God's Eye",
-  "description": "Live spatial intelligence in the browser.",
+  "name": "Omniviz",
+  "short_name": "Omniviz",
+  "description": "Open-source real-time worldwide simulation of markets, global events, and the economy. Fork of God's Eye View.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",

@@ -932,3 +932,12 @@ of 50 or more, which cannot be mg/m³ and keeps its label. Each view colours, ra
 legend on one scale (the US AQI, or the pollutant's EEA hourly bands). It is the
 one index everywhere: no network's own index is used or shown, and Canada's
 AQHI is retired.
+
+## Omniviz Signal Workspace feeds (keyless)
+
+Added for the Omniviz fork via `GET /api/omniviz/signals` (`server/providers/omniviz.js` + `src/omniviz/liveFeeds.js`). All four endpoints are free, public, and require no API key. When switched to **Sample** mode, the workspace uses deterministic synthetic sample data (`src/omniviz/sampleSignals.js`), clearly marked `SYNTHETIC SAMPLE DATA`.
+
+- **CoinGecko Public API** (`https://api.coingecko.com/api/v3/coins/markets`): top crypto market cap assets, USD prices, and 24-hour percent change. Subject to CoinGecko public API terms and rate limits.
+- **Frankfurter FX** (`https://api.frankfurter.app/latest`): open-source API exposing daily European Central Bank reference exchange rates (`USD` base). Observed date reflects the published ECB reference date.
+- **World Bank Open Data** (`https://api.worldbank.org/v2/country/.../indicator/NY.GDP.MKTP.KD.ZG`): latest annual real GDP growth (%) for selected major economies. Licensed under CC BY 4.0 by the World Bank.
+- **Wikimedia Top Pageviews** (`https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/...`): yesterday’s UTC top-viewed English Wikipedia articles (non-article namespaces filtered out). Public domain / CC0.

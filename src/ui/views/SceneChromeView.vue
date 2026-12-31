@@ -22,6 +22,7 @@ import { useGlobeActionsStore } from '../stores/globeActions.js';
 import Omnibar from './panels/Omnibar.vue';
 import RenderFailure from './panels/RenderFailure.vue';
 import WorldTimeline from './panels/WorldTimeline.vue';
+import OmnivizWorkspace from './panels/OmnivizWorkspace.vue';
 
 defineProps({
   // false: the page draws its own world-time controls over the world
@@ -102,7 +103,7 @@ function onToastLeave(kind, event) {
   <!-- Title -->
   <div id="title-bar">
     <div class="title-glow"></div>
-    <h1 aria-labelledby="title-wordmark"><UiButton class="title-logo brand-logo" data-logo-gaze data-logo-src="/logo.svg" :aria-label="t('Back to live at the starting view')" :title="t('Back to live at the starting view')" @click="globeActions.act('home')"><img src="/logo.svg" alt="" /></UiButton> <span id="title-wordmark" translate="no">GOD'S EYE <span class="title-accent">VIEW</span></span></h1>
+    <h1 aria-labelledby="title-wordmark"><UiButton class="title-logo brand-logo" data-logo-gaze data-logo-src="/logo.svg" :aria-label="t('Back to live at the starting view')" :title="t('Back to live at the starting view')" @click="globeActions.act('home')"><img src="/logo.svg" alt="" /></UiButton> <span id="title-wordmark" translate="no">OMNI<span class="title-accent">VIZ</span></span></h1>
     <p class="subtitle scene-text-holdout">{{ t('YOUR WINDOW TO THE WORLD') }}</p>
     <div v-if="fps" class="frame-rate-readout scene-text-holdout" :hidden="!fps.visible" :title="t('Rendered globe frames per second · toggle with `')">{{ fps.text }}</div>
   </div>
@@ -150,4 +151,5 @@ function onToastLeave(kind, event) {
   <ScreenAnnotations />
   <AwarenessDirection />
   <WorldTimeline :controls="worldTimelineControls" />
+  <OmnivizWorkspace />
 </template>

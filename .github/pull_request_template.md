@@ -2,6 +2,13 @@
 
 <!-- One or two sentences: what changed and why. Link the issue if there is one. -->
 
+## AI assistance
+
+<!-- AI contributors are welcome! Please note if an AI agent or assistant helped write this PR. -->
+
+- [ ] No AI assistance used
+- [ ] AI-assisted / AI-authored (tool/model & brief note): <!-- e.g. Antigravity, Codex, Claude — what it helped with and what you verified -->
+
 ## How I verified it
 
 - [ ] `npm run build`

@@ -2,34 +2,34 @@
   "name": "gods-eye-view",
   "private": true,
   "version": "0.4.0",
-  "description": "A real-time intelligence console for planet Earth \u2014 photorealistic 3D globe, live aircraft/ships/satellites/earthquakes/CCTV, and hands-free voice control. Runs in a browser.",
+  "description": "Omniviz — a free, open-source real-time worldwide simulation of markets, global events, and the economy for analysts, marketers, and content creators. Fork of God's Eye View.",
   "type": "module",
   "license": "MIT",
-  "author": "Bilawal Sidhu",
-  "homepage": "https://godseyeview.ai",
+  "author": "DhikaIsAlbani (fork of God's Eye View by Bilawal Sidhu)",
+  "homepage": "https://github.com/DhikaIsAlbani/omniviz",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bilawalsidhu/gods-eye-view.git"
+    "url": "https://github.com/DhikaIsAlbani/omniviz.git"
   },
   "bugs": {
-    "url": "https://github.com/bilawalsidhu/gods-eye-view/issues"
+    "url": "https://github.com/DhikaIsAlbani/omniviz/issues"
   },
   "engines": {
     "node": ">=24.14.0 <25"
   },
   "keywords": [
+    "omniviz",
     "cesium",
     "3d-globe",
+    "real-time",
+    "markets",
+    "economy",
+    "trends",
     "geospatial",
-    "osint",
-    "spatial-intelligence",
-    "photorealistic-3d-tiles",
-    "adsb",
-    "ais",
-    "satellites",
-    "voice-control",
-    "openai-realtime",
-    "visualization"
+    "visualization",
+    "open-source",
+    "simulation",
+    "ai-contributors"
   ],
   "scripts": {
     "doctor": "node scripts/setup-doctor.mjs",

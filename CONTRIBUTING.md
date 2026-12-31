@@ -1,6 +1,6 @@
-# Contributing to God's Eye View
+# Contributing to Omniviz
 
-Thanks for being here. God's Eye View is an open foundation for live spatial intelligence in the browser, and it gets better when more people run it, break it, and extend it.
+Thanks for being here. Omniviz is a free, open-source fork of [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) focused on real-time worldwide simulation of markets, global events, and the economy for analysts, marketers, and content creators. Both human contributors and AI coding agents are welcome.
 
 ## Getting set up
 
@@ -9,8 +9,8 @@ Prefer 24.22.1 or later: earlier releases lack the October 21, 2026 security
 fixes, including CVE-2026-111497 (a Brotli decoder flaw).
 
 ```bash
-git clone https://github.com/bilawalsidhu/gods-eye-view.git
-cd gods-eye-view
+git clone https://github.com/DhikaIsAlbani/omniviz.git
+cd omniviz
 nvm install 24.22.2
 nvm use 24.22.2
 npm install
@@ -294,16 +294,25 @@ UI, its stores or Vue (`npm run check:boundaries` refuses it):
 `src/data/layerPanelContract.test.mjs` checks every registered layer against
 this interface.
 
+## AI-assisted and AI agent contributors
+
+AI contributors (coding agents, copilots, and AI-assisted PRs) are explicitly welcome in Omniviz. To keep contributions useful and trustworthy for a solo-maintained open-source project:
+
+1. **Disclose AI assistance** in the PR description (tool/model used and what it helped with).
+2. **Keep diffs focused and reviewable.** Prefer small, single-purpose changes over sweeping refactors.
+3. **Run the checks you can** (`npm run build`, `npm test`, `npm run format:check`, `npm run check:boundaries`, or relevant `scripts/qa-*.mjs` gates) and report honestly what passed, failed, or could not run.
+4. **Be honest about data.** Never present synthetic, placeholder, or simulated data as live market, economic, or global intelligence. Label sample data clearly.
+5. **Respect architecture and licensing.** Follow `npm run check:boundaries`, preserve upstream and third-party notices, and never add unauthorized scraping or private/paywalled data sources.
+
 ## Maintainers
 
-God's Eye View is maintained by [Bilawal Sidhu](https://github.com/bilawalsidhu)
-and [Sameh Khamis](https://github.com/samehkhamis) at
-[Halfpixel](https://halfpixel.ai). Either maintainer can review and merge
-contributions.
+Omniviz is currently maintained solely by [**DhikaIsAlbani**](https://github.com/DhikaIsAlbani).
+
+It is an independent fork of [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view), originally created and maintained by [Bilawal Sidhu](https://github.com/bilawalsidhu) and [Sameh Khamis](https://github.com/samehkhamis) at Halfpixel.
 
 ## Ground rules
 
-- This is a tool for **public** data. Don't add scraping of sources whose terms forbid it, private/paywalled datasets, or anything that misrepresents public-data inference as authoritative intelligence.
+- This is a free, open-source tool for **public** data. Don't add scraping of sources whose terms forbid it, private/paywalled datasets, or anything that misrepresents public-data inference or synthetic simulations as authoritative intelligence.
 - Be decent to each other. Assume good faith, keep it constructive.
 
 By contributing, you agree your contributions are licensed under the project's [MIT License](LICENSE).
